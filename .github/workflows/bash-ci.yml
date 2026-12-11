@@ -2,7 +2,7 @@ name: bash ci
 
 on:
   push:
-    branches: [ main ]
+    branches: [ BASH-CI ]
     paths:
       - 'hello.sh' # Only triggers if an HTML file is added or modified
 
